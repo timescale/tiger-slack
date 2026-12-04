@@ -1,7 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
-    "local>timescale/renovate-config:default.json5",
-    "local>timescale/renovate-config:node.json5"
+    "config:recommended"
   ]
 }
